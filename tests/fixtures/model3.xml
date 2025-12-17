@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <model id="model3">
+    <listOfSpecies>
+      <species id="A" name="A"/>
+      <species id="B" name="B"/>
+      <species id="D" name="D"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="R1" reversible="true">
+        <listOfReactants>
+          <speciesReference species="A"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="B"/>
+        </listOfProducts>
+      </reaction>
+      <!-- D isolated: no reactions, thus SCC of size 1 with in-degree 0 -->
+    </listOfReactions>
+  </model>
+</sbml>

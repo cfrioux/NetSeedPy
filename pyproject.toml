@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netseedpy"
+version = "0.1.0"
+description = "Compute seed compounds from SBML metabolic networks via SCC condensation"
+authors = [{ name = "NetSeedPy Contributors" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LGPL-3.0-or-later"
+keywords = ["SBML", "metabolic network", "graph", "SCC", "seeds"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "networkx>=3.0",
+]
+
+[project.urls]
+Homepage = "https://example.com/netseedpy"
+
+[project.scripts]
+netseedpy = "netseedpy.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["netseedpy*"]
+exclude = ["NetSeedPerl*", "tests*"]
