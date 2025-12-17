@@ -22,6 +22,12 @@ NetSeedPy performs the following:
 pip install -e .
 ```
 
+Install directly from GitHub (main branch):
+
+```bash
+pip install git+https://github.com/cfrioux/NetSeedPy.git@main
+```
+
 ## CLI Usage
 
 ```bash
