@@ -28,6 +28,12 @@ Install directly from GitHub (main branch):
 pip install git+https://github.com/cfrioux/NetSeedPy.git@main
 ```
 
+Using SSH instead of HTTPS:
+
+```bash
+pip install git+ssh://git@github.com/cfrioux/NetSeedPy.git@main
+```
+
 ## CLI Usage
 
 ```bash
